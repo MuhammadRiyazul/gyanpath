@@ -16434,6 +16434,10 @@ Error generating stack: ` +
                 'work',
                 '\u0995\u09BE\u099C \u0993 \u09A6\u0995\u09CD\u09B7\u09A4\u09BE',
             ],
+            [
+                'atik',
+                '\u0986\u09A4\u09BF\u0995 \u0989\u09B2\u09CD\u09B2\u09BE\u09B9\u09B0 \u09B2\u09C7\u0996\u09BE',
+            ],
         ],
         Nb = [
             [
